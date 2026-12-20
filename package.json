@@ -20,7 +20,7 @@
     "bulma-slider": "^2.0.5",
     "html-escaper": "^3.0.3",
     "i": "^0.3.7",
-    "npm": "^11.6.1",
+    "npm": "^11.21.3",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-redux": "^9.2.0"
